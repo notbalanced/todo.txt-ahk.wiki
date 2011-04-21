@@ -1,2 +1,5 @@
-Display of main window
-[todo1.png]
+
+* [[Main Window]]
+* [[Options Dialog]]
+* [[Due Dates]]
+* [[Sub tasks]]
