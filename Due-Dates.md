@@ -1,3 +1,3 @@
-<- Back to [[Screenshots]]
+<- Back to [Screenshots](.\Screenshots)
 
 [[todo3.png]]
